@@ -1,4 +1,4 @@
-##New Migrations
+## New Migrations
 
 When you create a new migration for Pulitzer, in order to have semaphore find a schema.rb, you have to:
 1. Temporarily copy the migration to `spec/dummy/db/migrate`
